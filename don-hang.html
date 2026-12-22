@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đơn đã đặt – Trung Khanh Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Dela+Gothic+One&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="orders">
+  <header id="header" class="header"></header>
+
+  <main class="wrap page">
+    <h1>Đơn đã đặt</h1>
+
+    <section id="orders-empty" hidden>
+      <p>Chưa có đơn nào được đặt trên trình duyệt này.</p>
+      <a class="btn" href="index.html#thuc-don">Xem thực đơn</a>
+    </section>
+
+    <section id="orders-view" hidden>
+      <p class="orders-intro">Danh sách lưu trên trình duyệt này. Trạng thái do bạn tự cập nhật; muốn hỏi quán đang làm tới đâu, gọi <a data-href="tel"><span data-shop="phone"></span></a>.</p>
+      <label class="search orders-search">
+        <span class="sr-only">Tìm đơn</span>
+        <input id="order-search" type="search" placeholder="Tìm mã đơn, tên hoặc số điện thoại" autocomplete="off">
+      </label>
+      <div id="order-filters" class="filters" role="group" aria-label="Lọc theo trạng thái"></div>
+      <p id="order-status" class="sr-only" aria-live="polite"></p>
+      <div id="order-list" class="orders"></div>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/orders.js"></script>
+</body>
+</html>

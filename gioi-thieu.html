@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giới thiệu và chính sách – Trung Khanh Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Dela+Gothic+One&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+  <header id="header" class="header"></header>
+
+  <main class="wrap page">
+    <section class="about">
+      <div>
+        <h1>Giới thiệu Trung&nbsp;Khanh&nbsp;Food</h1>
+        <p class="lead">Trung Khanh Food là quán ăn bán các món Việt quen thuộc: cơm, bún, phở, đồ ăn nhẹ và đồ uống.</p>
+        <p>Quán giữ thực đơn ngắn để làm kỹ từng món. Món được làm sau khi có đơn. Với bún và phở, nước dùng được đóng riêng để sợi không bị nở trên đường giao.</p>
+        <p>Bạn có thể đặt trên website để quán giao tới, hoặc ghé lấy tại quán. Cần ít cay, không hành hay thêm đá, cứ ghi vào phần ghi chú khi đặt.</p>
+        <a class="btn" href="index.html#thuc-don">Xem thực đơn</a>
+      </div>
+      <div id="about-art" class="about-art"></div>
+    </section>
+
+    <section id="chinh-sach" class="policy">
+      <h2>Chính sách</h2>
+      <div class="policy-row">
+        <nav aria-label="Mục chính sách">
+          <a href="#giao-hang">Giao hàng</a>
+          <a href="#thanh-toan">Thanh toán</a>
+          <a href="#huy-don">Thay đổi và hủy đơn</a>
+          <a href="#doi-tra">Đổi món và hoàn tiền</a>
+          <a href="#bao-mat">Bảo mật thông tin</a>
+        </nav>
+        <div class="prose">
+          <h3 id="giao-hang">Giao hàng</h3>
+          <p>Quán nhận đơn từ <span data-shop="hours"></span> mỗi ngày. Khu vực giao: <span data-shop="area"></span>.</p>
+          <p>Phí giao là <span data-shop="shipFee"></span> mỗi đơn, miễn phí khi tiền món từ <span data-shop="freeShipFrom"></span>. Đến lấy tại quán không mất phí.</p>
+
+          <h3 id="thanh-toan">Thanh toán</h3>
+          <p>Bạn có thể trả tiền mặt khi nhận hàng hoặc chuyển khoản trước. Khi chuyển khoản, ghi mã đơn trong nội dung để quán đối chiếu.</p>
+
+          <h3 id="huy-don">Thay đổi và hủy đơn</h3>
+          <p>Gọi <a data-href="tel"><span data-shop="phone"></span></a> để sửa hoặc hủy đơn miễn phí khi quán chưa bắt đầu làm món. Món đã làm xong thì không hủy được.</p>
+
+          <h3 id="doi-tra">Đổi món và hoàn tiền</h3>
+          <p>Nếu món bị thiếu, sai hoặc đổ vỡ khi giao, hãy chụp ảnh và báo quán trong vòng 2 giờ sau khi nhận. Quán sẽ làm lại món hoặc hoàn tiền món đó, tùy bạn chọn.</p>
+          <p>Với đơn đã chuyển khoản, tiền được hoàn về tài khoản của bạn trong 1 đến 3 ngày làm việc.</p>
+
+          <h3 id="bao-mat">Bảo mật thông tin</h3>
+          <p>Quán chỉ dùng tên, số điện thoại và địa chỉ để giao đơn và liên lạc về đơn hàng, không bán hoặc chia sẻ cho bên quảng cáo.</p>
+          <p>Website lưu giỏ hàng, thông tin nhận hàng và các đơn gần đây ngay trên trình duyệt của bạn để lần sau đặt nhanh hơn. Xóa dữ liệu trang web trong trình duyệt là xóa hết các thông tin này.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/common.js"></script>
+  <script>document.querySelector("#about-art").innerHTML = dishArt("bun-cha");</script>
+</body>
+</html>

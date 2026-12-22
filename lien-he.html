@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thông tin quán và liên hệ – Trung Khanh Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Dela+Gothic+One&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <header id="header" class="header"></header>
+
+  <main class="wrap page">
+    <h1>Thông tin quán và liên hệ</h1>
+    <div class="two-col">
+      <section>
+        <p class="big-phone"><a data-href="tel"><span data-shop="phone"></span></a></p>
+        <p>Gọi số này để đặt món, sửa đơn hoặc hỏi tình trạng giao hàng.</p>
+        <dl class="info">
+          <div><dt>Giờ mở cửa</dt><dd><span data-shop="hours"></span> mỗi ngày <span class="status" data-open-status></span></dd></div>
+          <div><dt>Địa chỉ</dt><dd><span data-shop="address"></span><br><a data-href="map" target="_blank" rel="noopener">Xem đường đi trên Google Maps</a></dd></div>
+          <div><dt>Khu vực giao</dt><dd data-shop="area"></dd></div>
+          <div><dt>Zalo</dt><dd><a data-href="zalo" target="_blank" rel="noopener">Nhắn tin cho quán</a></dd></div>
+          <div><dt>Email</dt><dd><a data-href="mail"><span data-shop="email"></span></a></dd></div>
+        </dl>
+      </section>
+
+      <section class="panel">
+        <h2>Gửi lời nhắn</h2>
+        <p>Góp ý, đặt tiệc hoặc đặt số lượng lớn.</p>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="c-name">Tên của bạn</label>
+            <input id="c-name" name="name" autocomplete="name" maxlength="80">
+          </div>
+          <div class="field">
+            <label for="c-reply">Số điện thoại để quán gọi lại (không bắt buộc)</label>
+            <input id="c-reply" name="reply" type="tel" autocomplete="tel" maxlength="20">
+          </div>
+          <div class="field">
+            <label for="c-message">Nội dung</label>
+            <textarea id="c-message" name="message" rows="5" maxlength="1000"></textarea>
+          </div>
+          <button class="btn" type="submit">Soạn email</button>
+          <p id="contact-status" class="hint" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

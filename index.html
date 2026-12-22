@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trung Khanh Food – Đặt đồ ăn online</title>
+  <meta name="description" content="Đặt cơm, bún, phở, đồ ăn nhẹ và đồ uống tại Trung Khanh Food. Giao tận nơi hoặc đến lấy tại quán.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Dela+Gothic+One&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <header id="header" class="header"></header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-row">
+        <div class="hero-text">
+          <h1>Cơm nóng, phở nóng, giao tận cửa</h1>
+          <p>Chọn món, điền địa chỉ, trả tiền khi nhận. Miễn phí giao cho đơn từ <span data-shop="freeShipFrom"></span>.</p>
+          <a class="btn btn-yellow" href="#thuc-don">Xem thực đơn</a>
+        </div>
+        <div id="hero-art" class="hero-art"></div>
+      </div>
+    </section>
+
+    <section id="thuc-don" class="wrap menu">
+      <div class="menu-head">
+        <h2>Thực đơn</h2>
+        <label class="search">
+          <span class="sr-only">Tìm món</span>
+          <input id="search" type="search" placeholder="Tìm món, ví dụ: phở bò" autocomplete="off">
+        </label>
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Lọc theo nhóm món"></div>
+      <div id="menu-list"></div>
+    </section>
+  </main>
+
+  <a id="cart-bar" class="cart-bar" href="gio-hang.html" hidden></a>
+  <footer id="footer" class="footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
