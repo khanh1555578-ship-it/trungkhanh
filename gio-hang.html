@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giỏ hàng và thanh toán – Trung Khanh Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Dela+Gothic+One&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cart">
+  <header id="header" class="header"></header>
+
+  <main class="wrap page">
+    <section id="view-empty" hidden>
+      <h1>Giỏ hàng đang trống</h1>
+      <p>Chọn vài món trong thực đơn rồi quay lại đây để đặt.</p>
+      <a class="btn" href="index.html#thuc-don">Xem thực đơn</a>
+    </section>
+
+    <div id="view-cart" hidden>
+      <h1>Giỏ hàng và thanh toán</h1>
+      <ul id="cart-lines" class="lines"></ul>
+      <p><a href="index.html#thuc-don">Chọn thêm món</a></p>
+
+      <form id="order-form" class="checkout" novalidate>
+        <div class="checkout-fields">
+          <h2>Thông tin nhận hàng</h2>
+          <fieldset class="choices">
+            <legend>Cách nhận</legend>
+            <label><input type="radio" name="method" value="delivery" checked> Giao tận nơi</label>
+            <label><input type="radio" name="method" value="pickup"> Đến lấy tại quán</label>
+          </fieldset>
+
+          <div class="field">
+            <label for="name">Tên người nhận</label>
+            <input id="name" name="name" autocomplete="name" maxlength="80" aria-describedby="name-error">
+            <p id="name-error" class="error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Số điện thoại</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20" aria-describedby="phone-error">
+            <p id="phone-error" class="error" aria-live="polite"></p>
+          </div>
+          <div class="field" id="address-field">
+            <label for="address">Địa chỉ giao</label>
+            <input id="address" name="address" autocomplete="street-address" maxlength="200" aria-describedby="address-error">
+            <p id="address-error" class="error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="note">Ghi chú (không bắt buộc)</label>
+            <textarea id="note" name="note" rows="2" maxlength="300" placeholder="Ví dụ: ít cay, không hành"></textarea>
+          </div>
+
+          <fieldset class="choices">
+            <legend>Thanh toán</legend>
+            <label><input type="radio" name="pay" value="cash" checked> <span id="pay-cash-label">Tiền mặt khi nhận hàng</span></label>
+            <label><input type="radio" name="pay" value="bank"> Chuyển khoản</label>
+          </fieldset>
+          <p id="bank-info" class="notice" hidden></p>
+        </div>
+
+        <aside class="summary">
+          <h2>Tổng đơn</h2>
+          <dl id="summary"></dl>
+          <p id="ship-hint" class="hint"></p>
+          <p id="closed-note" class="notice" hidden>Quán đang đóng cửa. Đơn sẽ được làm khi mở cửa lúc <span data-shop="open"></span>.</p>
+          <button class="btn btn-block" type="submit">Đặt hàng</button>
+        </aside>
+      </form>
+    </div>
+
+    <section id="view-done" class="done" hidden>
+      <h1 id="done-title" tabindex="-1">Gửi đơn <span id="done-code"></span> cho quán</h1>
+      <p>Đơn đã tạo xong. Còn một bước: sao chép nội dung bên dưới và gửi qua Zalo để quán nhận đơn và gọi xác nhận.</p>
+      <pre id="done-text" class="ticket"></pre>
+      <p id="done-bank" class="notice" hidden></p>
+      <div class="actions">
+        <button type="button" class="btn" id="copy-order">Sao chép đơn</button>
+        <a class="btn btn-ghost" data-href="zalo" target="_blank" rel="noopener">Mở Zalo của quán</a>
+        <a class="btn btn-ghost" data-href="tel">Gọi quán</a>
+      </div>
+      <p id="copy-status" class="hint" aria-live="polite"></p>
+      <p>Gửi xong, vào <a href="don-hang.html">Đơn đã đặt</a> để cập nhật trạng thái và xem lại đơn.</p>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>
